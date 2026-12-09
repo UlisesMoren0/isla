@@ -1,0 +1,6 @@
+# Carpeta que Godot genera sola (importaciones y caché). No se sube.
+.godot/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
